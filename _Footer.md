@@ -1,0 +1,1 @@
+Squire Desktop by [Monarch](https://monarch.cards), [Support Discord](https://discord.gg/XBeMBHhM3Y). Copyright (AGPL) 2022.
