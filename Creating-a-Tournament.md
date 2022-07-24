@@ -27,4 +27,4 @@ Whether or not to require a player to checkin before being paired, very useful f
 Whether or not this tournament should be hosted via the Squire Services, online where other players can see information after the event.
 
 # After Creation
-After creation the tournament is saved to the file, see running a tournament](https://github.com/MonarchDevelopment/SquireDesktop/wiki/Running-A-Tournament) next.
+After creation the tournament is saved to the file, see [running a tournament](https://github.com/MonarchDevelopment/SquireDesktop/wiki/Running-a-Tournament) next.
